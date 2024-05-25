@@ -1,5 +1,10 @@
 # Bem vindo à wiki de sales-dash-backend
-Aqui você poderá encontrar como utilizar os recursos deste repositório. Todas as rotas utilizam a url `[host]/api/v1/[recurso]`, sendo `host` o endereço que a api pode ser acessada e `recurso`, sendo o recurso que deseja utilizar. Ex: `http://localhost:8000/api/v1/auth/users`
+## O que é Sales Dash?
+Sales Dash é um sistema de dashboard que recebe dados de vendas e apresenta as informações de comissões de vendas dos vendedores. O sistema calcula as comissões baseado em 4 tipos de vendas, e cada tipo de venda está associado a um plano de remuneração específico.
+
+## Sobre o que se trata esta wiki?
+Esta wiki é um guia sobre como utilizar o repositório sales-dash-backend que contém a api utilizada no projeto Sales Dash. Aqui você encontrará guias sobre como utilizar cada um dos recursos desta api.
+
 ## Recursos disponíveis
 - /auth - relacionado a usuários
 - /sells - operações básicas relacionadas a vendas
