@@ -6,7 +6,7 @@ Sales Dash é um sistema de dashboard que recebe dados de vendas e apresenta as 
 Esta wiki é um guia sobre como utilizar o repositório sales-dash-backend que contém a api utilizada no projeto Sales Dash. Aqui você encontrará guias sobre como utilizar cada um dos recursos desta api.
 
 ## Recursos disponíveis
-- /auth - relacionado a usuários
+- [/auth](https://github.com/C0demain/sales-dash-backend/wiki/Usu%C3%A1rios) - relacionado a usuários
 - /sells - operações básicas relacionadas a vendas
 - /commissions - relacionado a comissões
 - /products - relacionado a produtos
