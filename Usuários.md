@@ -6,12 +6,16 @@ Recurso utilizado para operações básicas relacionadas a usuários, incluindo 
 ---
 
 # Índice
-- []()
-- []()
+- [Criar novo usuário](#Criar-novo-usuário)
+- [Obter usuários](#Obter-usuários)
+- [Obter vendedores](#Obter-vendedores)
+- [Obter usuário por id](#Obter-usuário-por-id)
+- [Atualizar usuário](#Atualizar-usuário)
 
 # Exemplos de uso
 
-### Criar novo usuário
+## Criar novo usuário
+Adiciona um novo usuário na base de dados
 #### Request
 ```
 POST http://localhost:8000/api/v1/auth/register
@@ -36,9 +40,9 @@ POST http://localhost:8000/api/v1/auth/register
 }
 ```
 #### Dica: para criar um novo usuário administrador mude o atributo `role` de `user` para `admin`
----
 
-### Obter todos os usuários cadastrados
+## Obter usuários
+Retorna uma lista contendo informações de todos os usuários
 #### Request
 ```
 GET http://localhost:8000/api/v1/auth/users
@@ -63,9 +67,9 @@ GET http://localhost:8000/api/v1/auth/users
   ]
 }
 ```
----
 
-### Obter apenas vendedores cadastrados
+## Obter vendedores
+Retorna uma lista contendo informações apenas de vendedores
 #### Request
 ```
 GET http://localhost:8000/api/v1/auth/users/sellers
@@ -90,9 +94,9 @@ GET http://localhost:8000/api/v1/auth/users/sellers
   ]
 }
 ```
----
 
-### Obter vendedor por id
+## Obter usuário por id
+Retorna informações de um usuário baseado no id
 #### Request
 ```
 GET http://localhost:8000/api/v1/auth/user/{user_id}
@@ -117,9 +121,9 @@ GET http://localhost:8000/api/v1/auth/user/{user_id}
   ]
 }
 ```
----
 
-### Atualizar informações de usuário
+## Atualizar usuário
+Atualiza informações de um usuário já presente na base de dados baseado no id
 #### Request
 ```
 POST http://localhost:8000/api/v1/auth/user/{user_id}
