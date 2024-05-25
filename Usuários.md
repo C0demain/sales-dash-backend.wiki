@@ -1,5 +1,15 @@
-# Usuários
+# Definição
 Recurso utilizado para operações básicas relacionadas a usuários, incluindo operações de CRUD e autenticação
+
+### URL base do recurso:
+- `/auth`
+---
+
+# Índice
+- []()
+- []()
+
+# Exemplos de uso
 
 ### Criar novo usuário
 #### Request
