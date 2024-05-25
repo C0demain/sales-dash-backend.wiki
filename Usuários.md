@@ -6,7 +6,7 @@ Recurso utilizado para operações básicas relacionadas a usuários, incluindo 
 ---
 
 # Índice
-- [Criar novo usuário](#Criar-novo-usuário)
+- [Adicionar novo usuário](#Adicionar-novo-usuário)
 - [Obter usuários](#Obter-usuários)
 - [Obter vendedores](#Obter-vendedores)
 - [Obter usuário por id](#Obter-usuário-por-id)
@@ -14,7 +14,7 @@ Recurso utilizado para operações básicas relacionadas a usuários, incluindo 
 
 # Exemplos de uso
 
-## Criar novo usuário
+## Adicionar novo usuário
 Adiciona um novo usuário na base de dados
 #### Request
 ```
