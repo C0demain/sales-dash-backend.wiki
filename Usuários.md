@@ -11,6 +11,7 @@ Recurso utilizado para operações básicas relacionadas a usuários, incluindo 
 - [Obter vendedores](#Obter-vendedores)
 - [Obter usuário por id](#Obter-usuário-por-id)
 - [Atualizar usuário](#Atualizar-usuário)
+- [Excluir usuário](#Excluir-usuário)
 
 # Exemplos de uso
 
@@ -126,7 +127,7 @@ GET http://localhost:8000/api/v1/auth/user/{user_id}
 Atualiza informações de um usuário já presente na base de dados baseado no id
 #### Request
 ```
-POST http://localhost:8000/api/v1/auth/user/{user_id}
+PUT http://localhost:8000/api/v1/auth/user/{user_id}
 ```
 
 #### Request body
@@ -144,5 +145,20 @@ POST http://localhost:8000/api/v1/auth/user/{user_id}
 {
   "status": "Success",
   "message": "Successfully updated user"
+}
+```
+
+## Excluir usuário
+Excluir um usuário presente na base de dados
+#### Request
+```
+DELETE http://localhost:8000/api/v1/auth/user/{user_id}
+```
+
+#### Response
+```
+{
+  "status": "Success",
+  "message": "Successfully deleted user"
 }
 ```
