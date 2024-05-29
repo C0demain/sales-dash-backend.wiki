@@ -16,40 +16,62 @@ Recurso utilizado para operações básicas relacionadas a usuários, incluindo 
 # Exemplos de uso
 
 ## Adicionar novo usuário
-Adiciona um novo usuário na base de dados
-#### Request
+### Adicionar um novo vendedor
+Request
 ```
-POST http://localhost:8000/api/v1/auth/register
+POST http://localhost:8000/api/v1/auth/registerUser
 ```
 
-#### Request body
+Request body
 ```
 {
   name: "User",
   email: "user@gmail.com",
   password: 123,
-  cpf: "123456789",
-  role: "user"
+  cpf: "123456789"
 }
 ```
 
-#### Response
+Response
 ```
 {
   "status": "Success",
   "message": "Successfully registered user"
 }
 ```
-#### Dica: para criar um novo usuário administrador mude o atributo `role` de `user` para `admin`
+
+### Adicionar um novo gestor
+Request
+```
+POST http://localhost:8000/api/v1/auth/registerAdmin
+```
+
+Request body
+```
+{
+  name: "User",
+  email: "user@gmail.com",
+  password: 123,
+  cpf: "123456789"
+}
+```
+
+Response
+```
+{
+  "status": "Success",
+  "message": "Successfully registered user"
+}
+```
 
 ## Obter usuários
 Retorna uma lista contendo informações de todos os usuários
-#### Request
+Request
 ```
 GET http://localhost:8000/api/v1/auth/users
 ```
 
-#### Response
+Response
 ```
 {
   "status": "Success",
@@ -71,12 +93,12 @@ GET http://localhost:8000/api/v1/auth/users
 
 ## Obter vendedores
 Retorna uma lista contendo informações apenas de vendedores
-#### Request
+Request
 ```
 GET http://localhost:8000/api/v1/auth/users/sellers
 ```
 
-#### Response
+Response
 ```
 {
   "status": "Success",
@@ -98,12 +120,12 @@ GET http://localhost:8000/api/v1/auth/users/sellers
 
 ## Obter usuário por id
 Retorna informações de um usuário baseado no id
-#### Request
+Request
 ```
 GET http://localhost:8000/api/v1/auth/user/{user_id}
 ```
 
-#### Response
+Response
 ```
 {
   "status": "Success",
@@ -125,12 +147,12 @@ GET http://localhost:8000/api/v1/auth/user/{user_id}
 
 ## Atualizar usuário
 Atualiza informações de um usuário já presente na base de dados baseado no id
-#### Request
+Request
 ```
 PUT http://localhost:8000/api/v1/auth/user/{user_id}
 ```
 
-#### Request body
+Request body
 ```
 {
   name: "newUsername",
@@ -140,7 +162,7 @@ PUT http://localhost:8000/api/v1/auth/user/{user_id}
 }
 ```
 
-#### Response
+Response
 ```
 {
   "status": "Success",
@@ -150,12 +172,12 @@ PUT http://localhost:8000/api/v1/auth/user/{user_id}
 
 ## Excluir usuário
 Excluir um usuário presente na base de dados
-#### Request
+Request
 ```
 DELETE http://localhost:8000/api/v1/auth/user/{user_id}
 ```
 
-#### Response
+Response
 ```
 {
   "status": "Success",
