@@ -5,6 +5,7 @@ Recurso utilizado para operações básicas relacionadas a usuários, incluindo 
 ---
 
 # Índice
+- [Obter token de autenticação](#Obter-token-de-autenticação)
 - [Adicionar novo usuário](#Adicionar-novo-usuário)
 - [Obter usuários](#Obter-usuários)
 - [Obter vendedores](#Obter-vendedores)
@@ -13,6 +14,33 @@ Recurso utilizado para operações básicas relacionadas a usuários, incluindo 
 - [Excluir usuário](#Excluir-usuário)
 
 # Exemplos de uso
+
+## Obter token de autenticação
+Request
+```
+POST http://localhost:8000/api/v1/auth/login
+```
+
+Request body
+```
+{
+  email: "user@gmail.com",
+  password: 123
+}
+```
+
+Response
+```
+{
+  "status": "Success",
+  "message": "Successfully logged in",
+  "type": "Bearer",
+    "token": "...sfRl1zbHRR1j3SMIWbA1PtKx9cRjraoTupFZG2rBpdY",
+    "userId": 1,
+    "role": "admin",
+    "name": "User"
+}
+```
 
 ## Adicionar novo usuário
 ### Adicionar um novo vendedor
