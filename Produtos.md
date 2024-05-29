@@ -7,6 +7,7 @@ Recurso utilizado para operações CRUD relacionadas a produtos
 # Índice
 - [Adicionar novo produto](#Adicionar-novo-produto)
 - [Obter produtos](#Obter-produtos)
+- [Obter produto por id](#Obter-produto-por-id)
 - [Atualizar produto](#Atualizar-produto)
 - [Excluir produto](#Excluir-produto)
 
@@ -50,6 +51,31 @@ Response
   "status": "Success",
   "message": "Successfully fetched products",
   "products": [
+      {
+        "id": 1,
+        "name": "Esponja",
+        "description": "Pacote com 6 esponjas",
+        "createdAt": "2024-05-20T23:42:25.155Z",
+        "updatedAt": "2024-05-20T23:42:25.155Z"
+      }
+  ]
+}
+```
+
+## Obter produto por id
+Retorna informações de um produto baseado no id
+
+Request
+```
+GET http://localhost:8000/api/v1/products/{product_id}
+```
+
+Response
+```
+{
+  "status": "Success",
+  "message": "Successfully fetched product",
+  "product": [
       {
         "id": 1,
         "name": "Esponja",
