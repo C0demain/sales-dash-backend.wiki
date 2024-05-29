@@ -9,7 +9,7 @@ Esta wiki é um guia sobre como utilizar o repositório sales-dash-backend que c
 - [/auth](https://github.com/C0demain/sales-dash-backend/wiki/Usu%C3%A1rios) - relacionado a usuários
 - /sells - operações básicas relacionadas a vendas
 - /commissions - relacionado a comissões
-- /products - relacionado a produtos
+- [/products](https://github.com/C0demain/sales-dash-backend/wiki/Produtos) - relacionado a produtos
 - [/clients](https://github.com/C0demain/sales-dash-backend/wiki/Clientes) - relacionado a clientes
 - /dashboard - requisições mais avançadas relacionadas aos outros recursos
 
